@@ -39,13 +39,13 @@ public void main()
                 System.out.println("잘못된 메뉴입니다.");
         }
 
-        System.out.println("\n");
+        System.out.println();
     }
 }
 
 int buy(int money, int price, String drink)
 {
-    if (money - price < 0)
+    if (money < price)
     {
         System.out.println("잔돈이 부족합니다.");
         return money;
