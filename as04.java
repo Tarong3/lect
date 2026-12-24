@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class sp_1 {
+public class as04 {
     static final int PASSWORD = 1234, FEE = 500;
     static final Scanner sc = new Scanner(System.in);
     static int in = 0;
