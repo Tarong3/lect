@@ -70,17 +70,20 @@ public class as06 {
     }
 
     public static void markBoard(int[][] board, int num) {
-        COUNT++;
-
         for (int row = 0; row < SIZE; row++) {
             for (int col = 0; col < SIZE; col++) {
                 if (num == board[row][col]) {
                     board[row][col] = 0;
+                    COUNT++;
+
+                    System.out.println();
+                    return;
                 }
             }
         }
 
         System.out.println("이미 지웠거나 없는 번호입니다.");
+        System.out.println();
     }
 
     public static int countBingos(int[][] board) {
