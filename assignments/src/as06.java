@@ -15,12 +15,14 @@ public class as06 {
         while (true) {
             if (!sc.hasNextInt()) {
                 System.out.println("숫자만 입력해 주세요.");
-                String next = sc.nextLine();
+                sc.nextLine();
 
                 continue;
             }
 
-            return sc.nextInt();
+            int num = sc.nextInt();
+            sc.nextLine();
+            return num;
         }
     }
 

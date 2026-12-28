@@ -73,7 +73,7 @@ public class as05 {
                 System.out.printf("%d %% %d = %d\n", int1, int2, int1 % int2);
                 break;
             default:
-                System.out.println("이 글을 보고 있다면 도망치십시오. 잡혀서는 안 됩니다.");
+                System.out.println("이 글을 보고 있다면 도망치십시오. 그것에게 잡혀서는 안 됩니다.");
         }
 
         return true;

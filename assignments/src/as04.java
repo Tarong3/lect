@@ -2,13 +2,14 @@ import java.util.Scanner;
 
 public class as04 {
     static final int PASSWORD = 1234, FEE = 500;
+    static final int MAX_TRY = 3;
     static final Scanner sc = new Scanner(System.in);
     static int in = 0;
     static int out = 0;
 
     public static boolean login() {
-        for (int i = 0; i < 3;) {
-            System.out.print("비밀번호를 입력하세요 (" + (3 - i++) + "회 남음) > ");
+        for (int i = 0; i < MAX_TRY;) {
+            System.out.print("비밀번호를 입력하세요 (" + (MAX_TRY - i++) + "회 남음) > ");
 
             if (!sc.hasNextInt()) {
                 System.out.println("숫자만 입력해 주세요.");
@@ -23,7 +24,7 @@ public class as04 {
             }
         }
 
-        System.out.println("비밀번호를 3회 틀렸습니다. 프로그램을 종료합니다.");
+        System.out.printf("비밀번호를 %d회 틀렸습니다. 프로그램을 종료합니다.\n", MAX_TRY);
         return false;
     }
 
