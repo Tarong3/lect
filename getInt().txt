@@ -1,0 +1,15 @@
+public static int getInt() {
+        while (true) {
+            if (!sc.hasNextInt()) {
+                System.out.println("정수만 입력해 주세요.");
+                sc.nextLine();
+
+                continue;
+            }
+
+            int num = sc.nextInt();
+            sc.nextLine();
+
+            return num;
+        }
+    }

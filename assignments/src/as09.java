@@ -3,6 +3,7 @@ public class as09 {
 
     public static void printIntArr(int[] intArray) {
         System.out.print("[");
+
         for (int i = 0; i < intArray.length; i++) {
             if (i >= intArray.length - 1) {
                 System.out.printf("%d]\n", intArray[i]);
@@ -51,19 +52,26 @@ public class as09 {
         int[] copyArray = copyArray(intArray);
 
         while (true) {
-            sortArray(copyArray, stdNum);
+            boolean swap = sortArray(copyArray, stdNum);
             System.out.printf("%d회전 : ", (stdNum));
             printIntArr(copyArray);
+
+            if (!swap || stdNum == copyArray.length - 1)
+                break;
 
             stdNum++;
         }
     }
 
     static void main(String[] args) {
-        int[] array = {5, 3, 8, 1, 9, 2};
+        //int[] array = {5, 3, 8, 1, 9, 2};
+        //int[] array = {1, 2, 3, 5, 8, 9};
+        //int[] array = {9, 8, 5, 3, 2, 1};
+        int[] array = {1, 2, 3, 4, 5, 7, 6};
 
         printSort(array);
 
+        System.out.println("비교 횟수 : " + SORT_COUNT);
         System.out.print("정렬 후 원본 : ");
         printIntArr(array);
     }
