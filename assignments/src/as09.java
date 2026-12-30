@@ -44,6 +44,7 @@ public class as09 {
     }
 
     public static void printSort(int[] intArray) {
+        SORT_COUNT = 0;
         int stdNum = 1;
 
         System.out.print("원본 : ");
@@ -61,18 +62,21 @@ public class as09 {
 
             stdNum++;
         }
-    }
-
-    static void main(String[] args) {
-        //int[] array = {5, 3, 8, 1, 9, 2};
-        //int[] array = {1, 2, 3, 5, 8, 9};
-        //int[] array = {9, 8, 5, 3, 2, 1};
-        int[] array = {1, 2, 3, 4, 5, 7, 6};
-
-        printSort(array);
 
         System.out.println("비교 횟수 : " + SORT_COUNT);
         System.out.print("정렬 후 원본 : ");
-        printIntArr(array);
+        printIntArr(intArray);
+    }
+
+    static void main(String[] args) {
+        int[] array1 = {5, 3, 8, 1, 9, 2};
+        int[] array2 = {1, 2, 3, 5, 8, 9};
+        int[] array3 = {9, 8, 5, 3, 2, 1};
+        int[] array4 = {1, 2, 3, 4, 5, 7, 6};
+
+        printSort(array1);
+        printSort(array2);
+        printSort(array3);
+        printSort(array4);
     }
 }
